@@ -15,7 +15,7 @@ Watch the complete walkthrough and step-by-step explanation of all tasks and Pyt
 
 [![Watch Video Explanation](https://img.shields.io/badge/Watch%20Video%20Explanation-Click%20Here-red?style=for-the-badge&logo=youtube&logoColor=white)](https://drive.google.com/file/d/1C-SzddiUbPKK0wpfZHYTXj4EK6m11mk8/view?usp=sharing)
 
-* **Direct Link:** [https://github.com/Kush0319/Math-PR1.git](https://drive.google.com/file/d/1C-SzddiUbPKK0wpfZHYTXj4EK6m11mk8/view?usp=sharing)
+* **Direct Link:** [Link](https://drive.google.com/file/d/1C-SzddiUbPKK0wpfZHYTXj4EK6m11mk8/view?usp=sharing)
 
 ---
 
